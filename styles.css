@@ -1,0 +1,162 @@
+/* Status colours use Obsidian's theme variables, so they follow light/dark mode and the user's theme. */
+.plugin-health [data-status="active"] { --ph-color: var(--color-green); }
+.plugin-health [data-status="quiet"] { --ph-color: var(--color-yellow); }
+.plugin-health [data-status="stale"] { --ph-color: var(--color-orange); }
+.plugin-health [data-status="removed"] { --ph-color: var(--color-red); }
+.plugin-health [data-status="unlisted"] { --ph-color: var(--color-purple); }
+.plugin-health [data-status="unknown"] { --ph-color: var(--text-muted); }
+
+/* Colour-coding off: status is carried by icon and text only. */
+.plugin-health.ph-no-color [data-status] { --ph-color: var(--text-muted); }
+
+.plugin-health .ph-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--size-4-2);
+}
+
+.plugin-health .ph-header h4 {
+	margin: 0;
+}
+
+.plugin-health .ph-muted {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.plugin-health .ph-intro {
+	margin: var(--size-4-2) 0 var(--size-4-3);
+}
+
+.plugin-health .ph-loading,
+.plugin-health .ph-empty {
+	color: var(--text-muted);
+	padding: var(--size-4-4) 0;
+}
+
+.plugin-health .ph-error {
+	border-left: 3px solid var(--color-red);
+	padding: var(--size-4-1) var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+	font-size: var(--font-ui-small);
+}
+
+.plugin-health .ph-summary {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1);
+	margin-bottom: var(--size-4-3);
+}
+
+.plugin-health .ph-chip {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-4-1);
+	font-size: var(--font-ui-smaller);
+	border: 1px solid var(--ph-color);
+	background: transparent;
+	box-shadow: none;
+}
+
+.plugin-health .ph-chip[aria-pressed="true"] {
+	background: color-mix(in srgb, var(--ph-color) 20%, transparent);
+}
+
+.plugin-health .ph-controls {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--size-4-2);
+	margin-bottom: var(--size-4-3);
+}
+
+.plugin-health .ph-icon {
+	display: inline-flex;
+}
+
+.plugin-health .ph-icon svg {
+	width: var(--icon-xs);
+	height: var(--icon-xs);
+}
+
+.plugin-health .ph-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--size-4-1);
+	padding: 0 var(--size-4-2);
+	border-radius: var(--radius-s);
+	font-size: var(--font-ui-smaller);
+	font-weight: var(--font-semibold);
+	white-space: nowrap;
+	color: var(--ph-color);
+	background: color-mix(in srgb, var(--ph-color) 15%, transparent);
+}
+
+.plugin-health .ph-cards {
+	display: flex;
+	flex-direction: column;
+	gap: var(--size-4-2);
+}
+
+.plugin-health .ph-card {
+	border: 1px solid var(--background-modifier-border);
+	border-left: 4px solid var(--ph-color);
+	border-radius: var(--radius-m);
+	padding: var(--size-4-2) var(--size-4-3);
+}
+
+.plugin-health .ph-card-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--size-4-2);
+}
+
+.plugin-health .ph-name {
+	font-weight: var(--font-semibold);
+}
+
+.plugin-health .ph-tag {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-faint);
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 0 var(--size-4-1);
+}
+
+.plugin-health .ph-card-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--size-4-1) var(--size-4-3);
+	margin-top: var(--size-4-1);
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.plugin-health .ph-reason {
+	margin-top: var(--size-4-1);
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	font-style: italic;
+}
+
+.plugin-health .ph-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: var(--font-ui-small);
+}
+
+.plugin-health .ph-table th {
+	text-align: left;
+	color: var(--text-muted);
+	font-weight: var(--font-normal);
+	border-bottom: 1px solid var(--background-modifier-border);
+	padding: var(--size-4-1) var(--size-4-2);
+}
+
+.plugin-health .ph-table td {
+	border-bottom: 1px solid var(--background-modifier-border);
+	padding: var(--size-4-1) var(--size-4-2);
+	vertical-align: top;
+}

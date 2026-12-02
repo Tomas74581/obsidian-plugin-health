@@ -1,0 +1,173 @@
+{
+  "dataDate": "2026-09-23T00:23:13Z",
+  "thresholds": {
+    "activeMonths": 6,
+    "staleMonths": 12,
+    "layout": "cards",
+    "colorCoding": true,
+    "showDisabled": true,
+    "notifyOnStartup": false,
+    "cacheHours": 24
+  },
+  "listedPlugins": 7935,
+  "statusCounts": {
+    "stale": 1467,
+    "active": 5932,
+    "quiet": 533,
+    "removed": 3
+  },
+  "statusByAge": {
+    "established": 2452,
+    "added": 5483,
+    "byStatus": [
+      {
+        "status": "removed",
+        "listed before 2025-09-22": "0.1%",
+        "added since": "0.0%"
+      },
+      {
+        "status": "stale",
+        "listed before 2025-09-22": "59.6%",
+        "added since": "0.1%"
+      },
+      {
+        "status": "quiet",
+        "listed before 2025-09-22": "10.1%",
+        "added since": "5.2%"
+      },
+      {
+        "status": "active",
+        "listed before 2025-09-22": "30.1%",
+        "added since": "94.7%"
+      }
+    ]
+  },
+  "popularity": [
+    {
+      "status": "removed",
+      "medianDownloads": 3992,
+      "≥100k downloads": 0,
+      "≥1M downloads": 0,
+      "shareOfAllDownloads": "0.0%"
+    },
+    {
+      "status": "stale",
+      "medianDownloads": 5213,
+      "≥100k downloads": 78,
+      "≥1M downloads": 6,
+      "shareOfAllDownloads": "34.1%"
+    },
+    {
+      "status": "quiet",
+      "medianDownloads": 1370,
+      "≥100k downloads": 18,
+      "≥1M downloads": 0,
+      "shareOfAllDownloads": "4.7%"
+    },
+    {
+      "status": "active",
+      "medianDownloads": 367,
+      "≥100k downloads": 98,
+      "≥1M downloads": 20,
+      "shareOfAllDownloads": "61.2%"
+    }
+  ],
+  "popularStale": [
+    {
+      "name": "Dataview",
+      "downloads": 5015531,
+      "lastRelease": "2025-04-07"
+    },
+    {
+      "name": "Calendar",
+      "downloads": 3129388,
+      "lastRelease": "2021-04-20"
+    },
+    {
+      "name": "Style Settings",
+      "downloads": 2706661,
+      "lastRelease": "2024-08-24"
+    },
+    {
+      "name": "Kanban",
+      "downloads": 2691887,
+      "lastRelease": "2024-05-31"
+    },
+    {
+      "name": "Remotely Save",
+      "downloads": 2253130,
+      "lastRelease": "2024-10-20"
+    },
+    {
+      "name": "Iconize",
+      "downloads": 2235322,
+      "lastRelease": "2025-01-03"
+    }
+  ],
+  "sensitivity": [
+    {
+      "thresholds": "3/6 months",
+      "active": "56.8%",
+      "quiet": "18.0%",
+      "stale": "25.2%"
+    },
+    {
+      "thresholds": "6/12 months",
+      "active": "74.8%",
+      "quiet": "6.7%",
+      "stale": "18.5%"
+    },
+    {
+      "thresholds": "12/24 months",
+      "active": "81.5%",
+      "quiet": "7.4%",
+      "stale": "11.1%"
+    },
+    {
+      "thresholds": "12/36 months",
+      "active": "81.5%",
+      "quiet": "13.2%",
+      "stale": "5.2%"
+    }
+  ],
+  "backtest": {
+    "snapshotCommit": "6eaf6233e6ae45e032b859f45cd53d031c8c4f4b",
+    "snapshotDate": "2025-09-22T08:22:30Z",
+    "pluginsThen": 2633,
+    "byStatus": [
+      {
+        "status": "removed",
+        "pluginsThen": 2,
+        "on removed list now": "0.0%",
+        "no longer listed": "0.0%",
+        "released since": "0.0%"
+      },
+      {
+        "status": "stale",
+        "pluginsThen": 1173,
+        "on removed list now": "1.4%",
+        "no longer listed": "8.6%",
+        "released since": "16.8%"
+      },
+      {
+        "status": "quiet",
+        "pluginsThen": 493,
+        "on removed list now": "1.0%",
+        "no longer listed": "6.9%",
+        "released since": "32.7%"
+      },
+      {
+        "status": "active",
+        "pluginsThen": 965,
+        "on removed list now": "1.0%",
+        "no longer listed": "4.8%",
+        "released since": "65.3%"
+      }
+    ]
+  },
+  "delisted": {
+    "since": "2025-09-22T08:22:30Z",
+    "total": 181,
+    "onRemovedList": 30
+  }
+}

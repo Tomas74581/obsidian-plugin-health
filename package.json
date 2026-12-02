@@ -1,0 +1,19 @@
+{
+  "name": "obsidian-plugin-health",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Obsidian plugin that shows how actively each installed community plugin is maintained (SECO group project, ITU).",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc --noEmit --skipLibCheck && node esbuild.config.mjs production",
+    "evaluate": "esbuild scripts/evaluate-registry.ts --bundle --platform=node --format=esm --alias:obsidian=./scripts/obsidian-stub.mjs --outfile=scripts/.out/evaluate.mjs --log-level=warning && node scripts/.out/evaluate.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "builtin-modules": "^5.5.0",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.14.4",
+    "typescript": "^7.0.2"
+  }
+}

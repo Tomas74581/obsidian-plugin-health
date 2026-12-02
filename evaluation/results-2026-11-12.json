@@ -1,0 +1,186 @@
+{
+  "dataDate": "2026-11-12T11:56:19.861Z",
+  "thresholds": {
+    "activeMonths": 6,
+    "staleMonths": 12,
+    "layout": "cards",
+    "colorCoding": true,
+    "showDisabled": true,
+    "notifyOnStartup": false,
+    "cacheHours": 24
+  },
+  "listedPlugins": 10269,
+  "statusCounts": {
+    "stale": 1463,
+    "active": 8106,
+    "quiet": 677,
+    "removed": 3,
+    "unknown": 20
+  },
+  "statusByAge": {
+    "established": 2485,
+    "added": 7784,
+    "byStatus": [
+      {
+        "status": "removed",
+        "listed before 2025-11-12": "0.1%",
+        "added since": "0.0%"
+      },
+      {
+        "status": "stale",
+        "listed before 2025-11-12": "58.1%",
+        "added since": "0.2%"
+      },
+      {
+        "status": "quiet",
+        "listed before 2025-11-12": "11.1%",
+        "added since": "5.1%"
+      },
+      {
+        "status": "active",
+        "listed before 2025-11-12": "30.6%",
+        "added since": "94.4%"
+      },
+      {
+        "status": "unknown",
+        "listed before 2025-11-12": "0.0%",
+        "added since": "0.3%"
+      }
+    ]
+  },
+  "popularity": [
+    {
+      "status": "removed",
+      "medianDownloads": 4774,
+      "≥100k downloads": 0,
+      "≥1M downloads": 0,
+      "shareOfAllDownloads": "0.0%"
+    },
+    {
+      "status": "stale",
+      "medianDownloads": 5910,
+      "≥100k downloads": 76,
+      "≥1M downloads": 6,
+      "shareOfAllDownloads": "30.7%"
+    },
+    {
+      "status": "quiet",
+      "medianDownloads": 1746,
+      "≥100k downloads": 19,
+      "≥1M downloads": 0,
+      "shareOfAllDownloads": "5.1%"
+    },
+    {
+      "status": "active",
+      "medianDownloads": 437,
+      "≥100k downloads": 109,
+      "≥1M downloads": 23,
+      "shareOfAllDownloads": "64.1%"
+    },
+    {
+      "status": "unknown",
+      "medianDownloads": 0,
+      "≥100k downloads": 0,
+      "≥1M downloads": 0,
+      "shareOfAllDownloads": "0.0%"
+    }
+  ],
+  "popularStale": [
+    {
+      "name": "Dataview",
+      "downloads": 5307808,
+      "lastRelease": "2025-04-07"
+    },
+    {
+      "name": "Calendar",
+      "downloads": 3267333,
+      "lastRelease": "2021-04-20"
+    },
+    {
+      "name": "Style Settings",
+      "downloads": 2843435,
+      "lastRelease": "2024-08-24"
+    },
+    {
+      "name": "Kanban",
+      "downloads": 2829198,
+      "lastRelease": "2024-05-31"
+    },
+    {
+      "name": "Remotely Save",
+      "downloads": 2373365,
+      "lastRelease": "2024-10-20"
+    },
+    {
+      "name": "Iconize",
+      "downloads": 2302772,
+      "lastRelease": "2025-01-03"
+    }
+  ],
+  "sensitivity": [
+    {
+      "thresholds": "3/6 months",
+      "active": "57.0%",
+      "quiet": "21.9%",
+      "stale": "20.8%"
+    },
+    {
+      "thresholds": "6/12 months",
+      "active": "78.9%",
+      "quiet": "6.6%",
+      "stale": "14.2%"
+    },
+    {
+      "thresholds": "12/24 months",
+      "active": "85.5%",
+      "quiet": "5.4%",
+      "stale": "8.8%"
+    },
+    {
+      "thresholds": "12/36 months",
+      "active": "85.5%",
+      "quiet": "10.0%",
+      "stale": "4.3%"
+    }
+  ],
+  "backtest": {
+    "snapshotCommit": "ec5bc45e54205aadda70c53849404ec87cf4e3ac",
+    "snapshotDate": "2025-11-12T00:26:50Z",
+    "pluginsThen": 2672,
+    "byStatus": [
+      {
+        "status": "removed",
+        "pluginsThen": 2,
+        "on removed list now": "0.0%",
+        "no longer listed": "0.0%",
+        "released since": "0.0%"
+      },
+      {
+        "status": "stale",
+        "pluginsThen": 1238,
+        "on removed list now": "1.3%",
+        "no longer listed": "8.6%",
+        "released since": "18.3%"
+      },
+      {
+        "status": "quiet",
+        "pluginsThen": 507,
+        "on removed list now": "0.6%",
+        "no longer listed": "7.1%",
+        "released since": "36.5%"
+      },
+      {
+        "status": "active",
+        "pluginsThen": 925,
+        "on removed list now": "0.9%",
+        "no longer listed": "4.9%",
+        "released since": "67.8%"
+      }
+    ]
+  },
+  "delisted": {
+    "since": "2025-11-12T00:26:50Z",
+    "total": 187,
+    "onRemovedList": 26
+  }
+}

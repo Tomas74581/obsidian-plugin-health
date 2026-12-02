@@ -1,0 +1,9 @@
+{
+  "id": "plugin-health",
+  "name": "Plugin Health",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Shows how actively each installed community plugin is maintained, how widely it is used, whether it works on mobile, and whether it is still in the official directory. Uses only public data.",
+  "author": "SECO group (Tómas, Nawshin, Nynne)",
+  "isDesktopOnly": false
+}
